@@ -1,6 +1,4 @@
-========================
-1. HALF ADDER
-========================
+
 
 // a) Dataflow Level
 module full_adder_dataflow (S, C_out, A, B,C_in);
